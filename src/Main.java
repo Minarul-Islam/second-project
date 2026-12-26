@@ -1,6 +1,6 @@
 public class Main {
     static void main() {
-        System.out.println("This is my Son");
+        System.out.println("Enter Your name and roll");
         Show1 s=new Show1();
         s.name="Munna";
         s.roll=20;
